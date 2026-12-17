@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+@'
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+checkpoints/
+spark-warehouse/
+logs/
+data/
+*.pem
+'@ | Set-Content .gitignore
